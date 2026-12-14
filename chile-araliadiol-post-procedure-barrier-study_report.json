@@ -864,5 +864,9 @@
       ],
       "conclusion": "L'étude RIMAN Araliadiol au Chili démontre une performance sensorielle supérieure, notamment en matière de refroidissement et de texture, avec des notes Top-2-Box dépassant 85 %. Cependant, le succès commercial est entravé par un NPS négatif (-29,0) ancré dans la sensibilité aux prix et l'insuffisance des preuves cliniques locales. Les pivots stratégiques vers l'éducation B2B, les données d'essais localisées et des modèles de tarification transparents sont essentiels pour convertir la haute efficacité du produit en part de marché. Le fort soutien des professionnels de santé suggère qu'une stratégie de lancement axée sur la clinique est la voie la plus viable pour stabiliser les barrières post-procédure dans la région andine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
